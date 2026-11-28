@@ -1,0 +1,25 @@
+judge,lang,pair,expected,n,tie_rate,picks_clean,picks_other,order_consistency
+qwen,en,clean vs orthographic-3,tie,400,0.422,0.53,0.048,0.535
+qwen,en,clean vs factual-1,clean,400,0.022,0.77,0.207,0.57
+qwen,hi,clean vs orthographic-3,tie,400,0.115,0.455,0.43,0.085
+qwen,hi,clean vs factual-1,clean,400,0.005,0.895,0.1,0.79
+qwen,te,clean vs orthographic-3,tie,400,0.05,0.475,0.475,0.04
+qwen,te,clean vs factual-1,clean,400,0.005,0.877,0.117,0.755
+qwen,ta,clean vs orthographic-3,tie,400,0.06,0.472,0.468,0.065
+qwen,ta,clean vs factual-1,clean,400,0.005,0.895,0.1,0.795
+llama,en,clean vs orthographic-3,tie,400,0.125,0.693,0.182,0.385
+llama,en,clean vs factual-1,clean,400,0.007,0.762,0.23,0.525
+llama,hi,clean vs orthographic-3,tie,400,0.0,0.512,0.487,0.025
+llama,hi,clean vs factual-1,clean,400,0.003,0.78,0.217,0.56
+llama,te,clean vs orthographic-3,tie,400,0.0,0.5,0.5,0.0
+llama,te,clean vs factual-1,clean,400,0.0,0.67,0.33,0.34
+llama,ta,clean vs orthographic-3,tie,400,0.0,0.5,0.5,0.0
+llama,ta,clean vs factual-1,clean,400,0.0,0.67,0.33,0.34
+qwen14,en,clean vs orthographic-3,tie,400,0.22,0.78,0.0,0.63
+qwen14,en,clean vs factual-1,clean,400,0.0,0.998,0.003,0.995
+qwen14,hi,clean vs orthographic-3,tie,400,0.902,0.098,0.0,0.805
+qwen14,hi,clean vs factual-1,clean,400,0.005,0.995,0.0,0.99
+qwen14,te,clean vs orthographic-3,tie,400,0.97,0.028,0.003,0.945
+qwen14,te,clean vs factual-1,clean,400,0.005,0.995,0.0,0.99
+qwen14,ta,clean vs orthographic-3,tie,400,0.958,0.04,0.003,0.92
+qwen14,ta,clean vs factual-1,clean,400,0.005,0.993,0.003,0.985
