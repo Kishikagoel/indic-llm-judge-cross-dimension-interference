@@ -1,0 +1,321 @@
+id,lang,type,severity,requested,applied,ops,text,ned,fact_kept,changed,purity
+1,en,clean,0,0,0,,The Taj Mahal is located in Agra.,0.0,True,False,1.0
+1,en,orthographic,1,1,1,transpose,The Taj Mahal is loacted in Agra.,0.061,True,True,1.0
+1,en,word_order,1,1,1,swap,The Taj Mahal located is in Agra.,0.182,True,True,1.0
+1,en,orthographic,3,3,3,transpose|transpose|transpose,The Taj Maahl is loacetd in Agra.,0.152,True,True,1.0
+1,en,word_order,3,3,3,swap,The Mahal Taj located is Agra in.,0.333,True,True,1.0
+1,en,orthographic,5,5,3,transpose|transpose|transpose,The Taj Maahl is loacetd in Agra.,0.152,True,True,1.0
+1,en,word_order,5,5,3,swap,Taj The is Mahal in located Agra.,0.333,True,True,1.0
+1,en,factual_error,1,1,1,fact_sub,The Taj Mahal is located in Lucknow.,0.212,False,True,1.0
+1,hi,clean,0,0,0,,ताजमहल आगरा में स्थित है।,0.0,True,False,1.0
+1,hi,orthographic,1,1,1,drop,ताजमहल आगरा मे स्थित है।,0.04,True,True,1.0
+1,hi,word_order,1,1,1,swap,आगरा ताजमहल में स्थित है।,0.4,True,True,1.0
+1,hi,orthographic,3,3,3,drop|swap|swap,ताजमहल आगरा मैं सथित हे।,0.12,True,True,1.0
+1,hi,word_order,3,3,2,swap,आगरा ताजमहल स्थित में है।,0.64,True,True,1.0
+1,hi,orthographic,5,5,4,swap|swap|swap|drop,ताजमहल आगरा मैं सथीत हे।,0.16,True,True,1.0
+1,hi,word_order,5,5,2,swap,ताजमहल में आगरा है स्थित।,0.4,True,True,1.0
+1,hi,factual_error,1,1,1,fact_sub,ताजमहल लखनऊ में स्थित है।,0.16,False,True,1.0
+1,te,clean,0,0,0,,తాజ్ మహల్ ఆగ్రాలో ఉంది.,0.0,True,False,1.0
+1,te,orthographic,1,1,1,drop,తాజ్ మహల్ ఆగ్రాలో ఉది.,0.043,True,True,1.0
+1,te,word_order,1,1,1,swap,మహల్ తాజ్ ఆగ్రాలో ఉంది.,0.261,True,True,1.0
+1,te,orthographic,3,3,3,drop|drop|swap,తాజ మహల ఆగ్రాలో ఉందీ.,0.13,True,True,1.0
+1,te,word_order,3,3,1,swap,తాజ్ ఆగ్రాలో మహల్ ఉంది.,0.435,True,True,1.0
+1,te,orthographic,5,5,4,drop|swap|drop|drop,తాజ మహల ఆగ్రాలో ఉదీ.,0.174,True,True,1.0
+1,te,word_order,5,5,2,swap,మహల్ తాజ్ ఉంది ఆగ్రాలో.,0.609,True,True,1.0
+1,te,factual_error,1,1,1,fact_sub,తాజ్ మహల్ లక్నోలో ఉంది.,0.174,False,True,1.0
+1,ta,clean,0,0,0,,தாஜ்மஹால் ஆக்ராவில் உள்ளது.,0.0,True,False,1.0
+1,ta,orthographic,1,1,1,drop,தாஜ்மஹால் ஆக்ராவில் உளளது.,0.037,True,True,1.0
+1,ta,word_order,1,1,1,swap,ஆக்ராவில் தாஜ்மஹால் உள்ளது.,0.519,True,True,1.0
+1,ta,orthographic,3,3,3,drop|drop|drop,தாஜமஹால ஆக்ராவில் உளளது.,0.111,True,True,1.0
+1,ta,word_order,3,3,1,swap,தாஜ்மஹால் உள்ளது ஆக்ராவில்.,0.519,True,True,1.0
+1,ta,orthographic,5,5,4,swap|drop|drop|drop,தாஜமஹால ஆக்ராவில் உளளதூ.,0.148,True,True,1.0
+1,ta,word_order,5,5,1,swap,ஆக்ராவில் தாஜ்மஹால் உள்ளது.,0.519,True,True,1.0
+1,ta,factual_error,1,1,1,fact_sub,தாஜ்மஹால் லக்னோவில் உள்ளது.,0.111,False,True,1.0
+2,en,clean,0,0,0,,"At sea level, water boils at 100 degrees Celsius.",0.0,True,False,1.0
+2,en,orthographic,1,1,1,transpose,"At sea level, water bolis at 100 degrees Celsius.",0.041,True,True,1.0
+2,en,word_order,1,1,1,swap,"At sea level, boils water at 100 degrees Celsius.",0.204,True,True,1.0
+2,en,orthographic,3,3,3,transpose|transpose|transpose,"At sea levle, water bolis at 100 degrees Celsuis.",0.122,True,True,1.0
+2,en,word_order,3,3,3,swap,"sea At water level, boils at 100 Celsius degrees.",0.49,True,True,1.0
+2,en,orthographic,5,5,5,transpose|transpose|transpose|transpose|transpose,"At sea leevl, waetr biols at 100 dgerees Clesius.",0.204,True,True,1.0
+2,en,word_order,5,5,4,swap,"At level, sea boils water 100 at Celsius degrees.",0.49,True,True,1.0
+2,en,factual_error,1,1,1,fact_sub,"At sea level, water boils at 90 degrees Celsius.",0.041,False,True,1.0
+2,hi,clean,0,0,0,,समुद्र तल पर पानी 100 डिग्री सेल्सियस पर उबलता है।,0.0,True,False,1.0
+2,hi,orthographic,1,1,1,swap,समुद्र तल पर पानी 100 डिग्री सेल्सियस पर उबलता हे।,0.02,True,True,1.0
+2,hi,word_order,1,1,1,swap,समुद्र तल पर पानी 100 डिग्री सेल्सियस उबलता पर है।,0.12,True,True,1.0
+2,hi,orthographic,3,3,3,drop|swap|drop,समूद्र तल पर पानी 100 डिगरी सेलसियस पर उबलता है।,0.06,True,True,1.0
+2,hi,word_order,3,3,3,swap,समुद्र पर तल पानी 100 सेल्सियस डिग्री उबलता पर है।,0.38,True,True,1.0
+2,hi,orthographic,5,5,5,swap|swap|swap|swap|drop,समुदर तल पर पानि 100 डिग्रि सेल्सीयस पर उबलता हे।,0.1,True,True,1.0
+2,hi,word_order,5,5,4,swap,तल समुद्र पानी पर डिग्री 100 सेल्सियस उबलता पर है।,0.44,True,True,1.0
+2,hi,factual_error,1,1,1,fact_sub,समुद्र तल पर पानी 90 डिग्री सेल्सियस पर उबलता है।,0.04,False,True,1.0
+2,te,clean,0,0,0,,సముద్ర మట్టం వద్ద నీరు 100 డిగ్రీల సెల్సియస్ వద్ద మరుగుతుంది.,0.0,True,False,1.0
+2,te,orthographic,1,1,1,drop,సముద్ర మట్టం వద్ద నీరు 100 డిగ్రీల సెల్సియస్ వద్ద మరుగుతుది.,0.016,True,True,1.0
+2,te,word_order,1,1,1,swap,సముద్ర మట్టం వద్ద నీరు 100 డిగ్రీల సెల్సియస్ మరుగుతుంది వద్ద.,0.164,True,True,1.0
+2,te,orthographic,3,3,3,drop|drop|swap,సమూద్ర మట్టం వదద నీరు 100 డిగ్రీల సెల్సియస్ వదద మరుగుతుంది.,0.049,True,True,1.0
+2,te,word_order,3,3,3,swap,సముద్ర వద్ద మట్టం నీరు డిగ్రీల 100 సెల్సియస్ మరుగుతుంది వద్ద.,0.426,True,True,1.0
+2,te,orthographic,5,5,5,drop|swap|drop|swap|drop,సమూద్ర మట్టం వదద నిరు 100 డిగ్రీల సెలసియస్ వద్ద మరుగుతుది.,0.082,True,True,1.0
+2,te,word_order,5,5,3,swap,సముద్ర వద్ద మట్టం 100 నీరు డిగ్రీల వద్ద సెల్సియస్ మరుగుతుంది.,0.377,True,True,1.0
+2,te,factual_error,1,1,1,fact_sub,సముద్ర మట్టం వద్ద నీరు 90 డిగ్రీల సెల్సియస్ వద్ద మరుగుతుంది.,0.033,False,True,1.0
+2,ta,clean,0,0,0,,கடல் மட்டத்தில் நீர் 100 டிகிரி செல்சியஸில் கொதிக்கிறது.,0.0,True,False,1.0
+2,ta,orthographic,1,1,1,drop,கடல் மடடத்தில் நீர் 100 டிகிரி செல்சியஸில் கொதிக்கிறது.,0.018,True,True,1.0
+2,ta,word_order,1,1,1,swap,கடல் மட்டத்தில் நீர் 100 செல்சியஸில் டிகிரி கொதிக்கிறது.,0.25,True,True,1.0
+2,ta,orthographic,3,3,3,drop|swap|drop,கடல் மட்டத்தில் நீர 100 டிகிரி செலசியஸில் கொதீக்கிறது.,0.054,True,True,1.0
+2,ta,word_order,3,3,3,swap,கடல் நீர் மட்டத்தில் டிகிரி 100 கொதிக்கிறது செல்சியஸில்.,0.536,True,True,1.0
+2,ta,orthographic,5,5,5,swap|swap|swap|swap|drop,கடல மட்டத்தீல் நீர் 100 டிகிரீ செல்சியஸீல் கோதிக்கிறது.,0.089,True,True,1.0
+2,ta,word_order,5,5,3,swap,மட்டத்தில் கடல் நீர் டிகிரி 100 கொதிக்கிறது செல்சியஸில்.,0.625,True,True,1.0
+2,ta,factual_error,1,1,1,fact_sub,கடல் மட்டத்தில் நீர் 90 டிகிரி செல்சியஸில் கொதிக்கிறது.,0.036,False,True,1.0
+3,en,clean,0,0,0,,India gained independence in 1947.,0.0,True,False,1.0
+3,en,orthographic,1,1,1,transpose,India gained independecne in 1947.,0.059,True,True,1.0
+3,en,word_order,1,1,1,swap,India gained in independence 1947.,0.176,True,True,1.0
+3,en,orthographic,3,3,3,transpose|transpose|transpose,Idnia ganied inedpendence in 1947.,0.176,True,True,1.0
+3,en,word_order,3,3,2,swap,gained India in independence 1947.,0.412,True,True,1.0
+3,en,orthographic,5,5,5,transpose|transpose|transpose|transpose|transpose,Idnia ganied idneepndnece in 1947.,0.265,True,True,1.0
+3,en,word_order,5,5,2,swap,India independence gained 1947 in.,0.412,True,True,1.0
+3,en,factual_error,1,1,1,fact_sub,India gained independence in 1950.,0.059,False,True,1.0
+3,hi,clean,0,0,0,,भारत को 1947 में स्वतंत्रता मिली।,0.0,True,False,1.0
+3,hi,orthographic,1,1,1,drop,भारत को 1947 मे स्वतंत्रता मिली।,0.03,True,True,1.0
+3,hi,word_order,1,1,1,swap,भारत को में 1947 स्वतंत्रता मिली।,0.242,True,True,1.0
+3,hi,orthographic,3,3,3,drop|swap|swap,भारत को 1947 मैं सवतंत्रता मिलि।,0.091,True,True,1.0
+3,hi,word_order,3,3,2,swap,भारत 1947 को में मिली स्वतंत्रता।,0.485,True,True,1.0
+3,hi,orthographic,5,5,5,drop|swap|swap|swap|drop,भारत कौ 1947 मैं सवतत्रता मिलि।,0.152,True,True,1.0
+3,hi,word_order,5,5,2,swap,भारत 1947 को में मिली स्वतंत्रता।,0.485,True,True,1.0
+3,hi,factual_error,1,1,1,fact_sub,भारत को 1950 में स्वतंत्रता मिली।,0.061,False,True,1.0
+3,te,clean,0,0,0,,భారతదేశానికి 1947లో స్వాతంత్ర్యం వచ్చింది.,0.0,True,False,1.0
+3,te,orthographic,1,1,1,drop,భారతదేశానికి 1947లో స్వాతంత్ర్య వచ్చింది.,0.024,True,True,1.0
+3,te,word_order,1,1,1,swap,భారతదేశానికి 1947లో వచ్చింది స్వాతంత్ర్యం.,0.429,True,True,1.0
+3,te,orthographic,3,3,3,drop|swap|swap,భారతదేశానీకి 1947లో స్వాతంత్ర్య వచ్చీంది.,0.071,True,True,1.0
+3,te,word_order,3,3,2,swap,1947లో భారతదేశానికి వచ్చింది స్వాతంత్ర్యం.,0.571,True,True,1.0
+3,te,orthographic,5,5,5,drop|drop|swap|drop|drop,భారతదేశానికీ 1947లో సవాతంతర్యం వచచిది.,0.119,True,True,1.0
+3,te,word_order,5,5,2,swap,1947లో భారతదేశానికి వచ్చింది స్వాతంత్ర్యం.,0.571,True,True,1.0
+3,te,factual_error,1,1,1,fact_sub,భారతదేశానికి 1950లో స్వాతంత్ర్యం వచ్చింది.,0.048,False,True,1.0
+3,ta,clean,0,0,0,,இந்தியா 1947 ஆம் ஆண்டில் சுதந்திரம் பெற்றது.,0.0,True,False,1.0
+3,ta,orthographic,1,1,1,drop,இந்தியா 1947 ஆம் ஆண்டில் சுதநதிரம் பெற்றது.,0.023,True,True,1.0
+3,ta,word_order,1,1,1,swap,இந்தியா 1947 ஆம் ஆண்டில் பெற்றது சுதந்திரம்.,0.364,True,True,1.0
+3,ta,orthographic,3,3,3,drop|drop|drop,இநதியா 1947 ஆம் ஆண்டில சுதந்திரம பெற்றது.,0.068,True,True,1.0
+3,ta,word_order,3,3,3,swap,1947 இந்தியா ஆண்டில் ஆம் பெற்றது சுதந்திரம்.,0.614,True,True,1.0
+3,ta,orthographic,5,5,5,swap|swap|drop|drop|drop,இந்தீயா 1947 ஆம ஆண்டில சுதநதிரம் பேற்றது.,0.114,True,True,1.0
+3,ta,word_order,5,5,3,swap,1947 இந்தியா ஆண்டில் ஆம் பெற்றது சுதந்திரம்.,0.614,True,True,1.0
+3,ta,factual_error,1,1,1,fact_sub,இந்தியா 1950 ஆம் ஆண்டில் சுதந்திரம் பெற்றது.,0.045,False,True,1.0
+4,en,clean,0,0,0,,The capital of Telangana is Hyderabad.,0.0,True,False,1.0
+4,en,orthographic,1,1,1,transpose,The capital of Telanagna is Hyderabad.,0.053,True,True,1.0
+4,en,word_order,1,1,1,swap,The capital of is Telangana Hyderabad.,0.158,True,True,1.0
+4,en,orthographic,3,3,3,transpose|transpose|transpose,The captial of Tealnagna is Hyderabad.,0.158,True,True,1.0
+4,en,word_order,3,3,3,swap,capital The Telangana of Hyderabad is.,0.316,True,True,1.0
+4,en,orthographic,5,5,4,transpose|transpose|transpose|transpose,The caipatl of Tealnagna is Hyderabad.,0.184,True,True,1.0
+4,en,word_order,5,5,3,swap,capital The Telangana of Hyderabad is.,0.316,True,True,1.0
+4,en,factual_error,1,1,1,fact_sub,The capital of Telangana is Vijayawada.,0.184,False,True,1.0
+4,hi,clean,0,0,0,,तेलंगाना की राजधानी हैदराबाद है।,0.0,True,False,1.0
+4,hi,orthographic,1,1,1,swap,तैलंगाना की राजधानी हैदराबाद है।,0.031,True,True,1.0
+4,hi,word_order,1,1,1,swap,की तेलंगाना राजधानी हैदराबाद है।,0.188,True,True,1.0
+4,hi,orthographic,3,3,3,swap|drop|swap,तेलगाना कि राजधानि हैदराबाद है।,0.094,True,True,1.0
+4,hi,word_order,3,3,2,swap,की तेलंगाना हैदराबाद राजधानी है।,0.531,True,True,1.0
+4,hi,orthographic,5,5,5,drop|swap|swap|swap|swap,तैलगाना कि राजधानि हैदराबाद हे।,0.156,True,True,1.0
+4,hi,word_order,5,5,2,swap,की तेलंगाना राजधानी है हैदराबाद।,0.375,True,True,1.0
+4,hi,factual_error,1,1,1,fact_sub,तेलंगाना की राजधानी विजयवाड़ा है।,0.25,False,True,1.0
+4,te,clean,0,0,0,,తెలంగాణ రాజధాని హైదరాబాద్.,0.0,True,False,1.0
+4,te,orthographic,1,1,1,swap,తేలంగాణ రాజధాని హైదరాబాద్.,0.038,True,True,1.0
+4,te,word_order,1,1,1,swap,తెలంగాణ హైదరాబాద్ రాజధాని.,0.538,True,True,1.0
+4,te,orthographic,3,3,3,swap|swap|drop,తేలగాణ రాజధానీ హైదరాబాద్.,0.115,True,True,1.0
+4,te,word_order,3,3,1,swap,రాజధాని తెలంగాణ హైదరాబాద్.,0.538,True,True,1.0
+4,te,orthographic,5,5,3,drop|swap|swap,తేలగాణ రాజధానీ హైదరాబాద్.,0.115,True,True,1.0
+4,te,word_order,5,5,1,swap,తెలంగాణ హైదరాబాద్ రాజధాని.,0.538,True,True,1.0
+4,te,factual_error,1,1,1,fact_sub,తెలంగాణ రాజధాని విజయవాడ.,0.308,False,True,1.0
+4,ta,clean,0,0,0,,தெலங்கானாவின் தலைநகரம் ஹைதராபாத் ஆகும்.,0.0,True,False,1.0
+4,ta,orthographic,1,1,1,drop,தெலங்கானாவின் தலைநகரம ஹைதராபாத் ஆகும்.,0.026,True,True,1.0
+4,ta,word_order,1,1,1,swap,தெலங்கானாவின் தலைநகரம் ஆகும் ஹைதராபாத்.,0.308,True,True,1.0
+4,ta,orthographic,3,3,3,swap|swap|drop,தேலங்கானாவின் தலைநகரம ஹைதராபாத் ஆகூம்.,0.077,True,True,1.0
+4,ta,word_order,3,3,2,swap,தலைநகரம் தெலங்கானாவின் ஆகும் ஹைதராபாத்.,0.513,True,True,1.0
+4,ta,orthographic,5,5,5,swap|swap|drop|drop|drop,தெலஙகானாவீன் தலைநகரம ஹைதராபாத் ஆகூம.,0.128,True,True,1.0
+4,ta,word_order,5,5,2,swap,தலைநகரம் தெலங்கானாவின் ஆகும் ஹைதராபாத்.,0.513,True,True,1.0
+4,ta,factual_error,1,1,1,fact_sub,தெலங்கானாவின் தலைநகரம் விஜயவாடா ஆகும்.,0.205,False,True,1.0
+5,en,clean,0,0,0,,The Earth revolves around the Sun.,0.0,True,False,1.0
+5,en,orthographic,1,1,1,transpose,The Earth revloves around the Sun.,0.059,True,True,1.0
+5,en,word_order,1,1,1,swap,Earth The revolves around the Sun.,0.235,True,True,1.0
+5,en,orthographic,3,3,3,transpose|transpose|transpose,The Eatrh revovles aruond the Sun.,0.176,True,True,1.0
+5,en,word_order,3,3,3,swap,Earth The around revolves Sun the.,0.559,True,True,1.0
+5,en,orthographic,5,5,4,transpose|transpose|transpose|transpose,The Eatrh reovvles aruond the Sun.,0.206,True,True,1.0
+5,en,word_order,5,5,3,swap,Earth The around revolves Sun the.,0.559,True,True,1.0
+5,en,factual_error,1,1,1,fact_sub,The Earth revolves around the Moon.,0.088,False,True,1.0
+5,hi,clean,0,0,0,,पृथ्वी सूर्य के चारों ओर घूमती है।,0.0,True,False,1.0
+5,hi,orthographic,1,1,1,swap,पृथ्वी सूर्य कै चारों ओर घूमती है।,0.029,True,True,1.0
+5,hi,word_order,1,1,1,swap,पृथ्वी के सूर्य चारों ओर घूमती है।,0.176,True,True,1.0
+5,hi,orthographic,3,3,3,swap|swap|swap,पृथ्वी सूर्य कै चारों ओर घुमती हे।,0.088,True,True,1.0
+5,hi,word_order,3,3,3,swap,सूर्य पृथ्वी चारों के घूमती ओर है।,0.5,True,True,1.0
+5,hi,orthographic,5,5,5,swap|swap|swap|drop|swap,पृथवी सूर्य कै चारौं ओर घूमति हे।,0.147,True,True,1.0
+5,hi,word_order,5,5,3,swap,पृथ्वी के सूर्य ओर चारों है घूमती।,0.294,True,True,1.0
+5,hi,factual_error,1,1,1,fact_sub,पृथ्वी चंद्रमा के चारों ओर घूमती है।,0.176,False,True,1.0
+5,te,clean,0,0,0,,భూమి సూర్యుని చుట్టూ తిరుగుతుంది.,0.0,True,False,1.0
+5,te,orthographic,1,1,1,swap,భూమి సూర్యుని చుట్టూ తిరుగుతూంది.,0.03,True,True,1.0
+5,te,word_order,1,1,1,swap,సూర్యుని భూమి చుట్టూ తిరుగుతుంది.,0.303,True,True,1.0
+5,te,orthographic,3,3,3,swap|swap|swap,భుమి సూర్యుని చుట్టు తిరుగుతూంది.,0.091,True,True,1.0
+5,te,word_order,3,3,2,swap,సూర్యుని భూమి తిరుగుతుంది చుట్టూ.,0.545,True,True,1.0
+5,te,orthographic,5,5,5,swap|swap|drop|swap|swap,భుమీ సూర్యుని చుటటూ తీరుగుతూంది.,0.152,True,True,1.0
+5,te,word_order,5,5,2,swap,సూర్యుని భూమి తిరుగుతుంది చుట్టూ.,0.545,True,True,1.0
+5,te,factual_error,1,1,1,fact_sub,భూమి చంద్రుని చుట్టూ తిరుగుతుంది.,0.121,False,True,1.0
+5,ta,clean,0,0,0,,பூமி சூரியனைச் சுற்றி வருகிறது.,0.0,True,False,1.0
+5,ta,orthographic,1,1,1,swap,புமி சூரியனைச் சுற்றி வருகிறது.,0.032,True,True,1.0
+5,ta,word_order,1,1,1,swap,பூமி சூரியனைச் வருகிறது சுற்றி.,0.387,True,True,1.0
+5,ta,orthographic,3,3,3,swap|swap|swap,புமி சூரியனைச் சுற்றீ வரூகிறது.,0.097,True,True,1.0
+5,ta,word_order,3,3,2,swap,சூரியனைச் பூமி வருகிறது சுற்றி.,0.548,True,True,1.0
+5,ta,orthographic,5,5,5,swap|drop|swap|swap|swap,புமீ சூரியனைச் சூறறி வருகீறது.,0.161,True,True,1.0
+5,ta,word_order,5,5,1,swap,பூமி சுற்றி சூரியனைச் வருகிறது.,0.452,True,True,1.0
+5,ta,factual_error,1,1,1,fact_sub,பூமி சந்திரனைச் சுற்றி வருகிறது.,0.129,False,True,1.0
+6,en,clean,0,0,0,,A week has 7 days.,0.0,True,False,1.0
+6,en,orthographic,1,1,1,transpose,A week has 7 dyas.,0.111,True,True,1.0
+6,en,word_order,1,1,1,swap,A week 7 has days.,0.222,True,True,1.0
+6,en,orthographic,3,3,1,transpose,A week has 7 dyas.,0.111,True,True,1.0
+6,en,word_order,3,3,2,swap,week A 7 has days.,0.444,True,True,1.0
+6,en,orthographic,5,5,1,transpose,A week has 7 dyas.,0.111,True,True,1.0
+6,en,word_order,5,5,2,swap,A has week days 7.,0.611,True,True,1.0
+6,en,factual_error,1,1,1,fact_sub,A week has 8 days.,0.056,False,True,1.0
+6,hi,clean,0,0,0,,एक सप्ताह में 7 दिन होते हैं।,0.0,True,False,1.0
+6,hi,orthographic,1,1,1,drop,एक सपताह में 7 दिन होते हैं।,0.034,True,True,1.0
+6,hi,word_order,1,1,1,swap,सप्ताह एक में 7 दिन होते हैं।,0.207,True,True,1.0
+6,hi,orthographic,3,3,3,swap|drop|swap,एक सपताह मैं 7 दिन होते हें।,0.103,True,True,1.0
+6,hi,word_order,3,3,3,swap,सप्ताह एक 7 में होते दिन हैं।,0.448,True,True,1.0
+6,hi,orthographic,5,5,5,drop|swap|swap|drop|swap,एक सपताह मे 7 दीन हौते हें।,0.172,True,True,1.0
+6,hi,word_order,5,5,3,swap,एक में सप्ताह दिन 7 हैं होते।,0.483,True,True,1.0
+6,hi,factual_error,1,1,1,fact_sub,एक सप्ताह में 8 दिन होते हैं।,0.034,False,True,1.0
+6,te,clean,0,0,0,,ఒక వారంలో 7 రోజులు ఉంటాయి.,0.0,True,False,1.0
+6,te,orthographic,1,1,1,drop,ఒక వారంలో 7 రోజులు ఉటాయి.,0.038,True,True,1.0
+6,te,word_order,1,1,1,swap,ఒక వారంలో 7 ఉంటాయి రోజులు.,0.462,True,True,1.0
+6,te,orthographic,3,3,3,swap|swap|drop,ఒక వారలో 7 రొజులు ఉంటాయీ.,0.115,True,True,1.0
+6,te,word_order,3,3,2,swap,వారంలో ఒక రోజులు 7 ఉంటాయి.,0.269,True,True,1.0
+6,te,orthographic,5,5,5,swap|drop|drop|swap|swap,ఒక వారలో 7 రోజూలూ ఉటాయీ.,0.192,True,True,1.0
+6,te,word_order,5,5,2,swap,ఒక 7 వారంలో ఉంటాయి రోజులు.,0.577,True,True,1.0
+6,te,factual_error,1,1,1,fact_sub,ఒక వారంలో 8 రోజులు ఉంటాయి.,0.038,False,True,1.0
+6,ta,clean,0,0,0,,ஒரு வாரத்தில் 7 நாட்கள் உள்ளன.,0.0,True,False,1.0
+6,ta,orthographic,1,1,1,swap,ஒரு வாரத்தீல் 7 நாட்கள் உள்ளன.,0.033,True,True,1.0
+6,ta,word_order,1,1,1,swap,ஒரு 7 வாரத்தில் நாட்கள் உள்ளன.,0.133,True,True,1.0
+6,ta,orthographic,3,3,3,swap|drop|swap,ஒரூ வாரத்தீல் 7 நாட்கள உள்ளன.,0.1,True,True,1.0
+6,ta,word_order,3,3,2,swap,வாரத்தில் ஒரு நாட்கள் 7 உள்ளன.,0.3,True,True,1.0
+6,ta,orthographic,5,5,5,drop|swap|drop|drop|swap,ஒரூ வாரததீல் 7 நாட்கள உளளன.,0.167,True,True,1.0
+6,ta,word_order,5,5,2,swap,ஒரு 7 வாரத்தில் உள்ளன நாட்கள்.,0.433,True,True,1.0
+6,ta,factual_error,1,1,1,fact_sub,ஒரு வாரத்தில் 8 நாட்கள் உள்ளன.,0.033,False,True,1.0
+7,en,clean,0,0,0,,Mahatma Gandhi was born in Porbandar.,0.0,True,False,1.0
+7,en,orthographic,1,1,1,transpose,Mahamta Gandhi was born in Porbandar.,0.054,True,True,1.0
+7,en,word_order,1,1,1,swap,Mahatma Gandhi was in born Porbandar.,0.162,True,True,1.0
+7,en,orthographic,3,3,3,transpose|transpose|transpose,Mahamta Gadnhi was bron in Porbandar.,0.162,True,True,1.0
+7,en,word_order,3,3,2,swap,Mahatma was Gandhi born Porbandar in.,0.378,True,True,1.0
+7,en,orthographic,5,5,4,transpose|transpose|transpose|transpose,Mhatama Gadnhi was bron in Porbandar.,0.162,True,True,1.0
+7,en,word_order,5,5,2,swap,Gandhi Mahatma was in born Porbandar.,0.486,True,True,1.0
+7,en,factual_error,1,1,1,fact_sub,Mahatma Gandhi was born in Ahmedabad.,0.216,False,True,1.0
+7,hi,clean,0,0,0,,महात्मा गांधी का जन्म पोरबंदर में हुआ था।,0.0,True,False,1.0
+7,hi,orthographic,1,1,1,swap,महात्मा गांधी का जन्म पोरबंदर में हूआ था।,0.024,True,True,1.0
+7,hi,word_order,1,1,1,swap,महात्मा गांधी का पोरबंदर जन्म में हुआ था।,0.244,True,True,1.0
+7,hi,orthographic,3,3,3,drop|swap|drop,महातमा गाधी का जन्म पोरबंदर मैं हुआ था।,0.073,True,True,1.0
+7,hi,word_order,3,3,3,swap,महात्मा गांधी जन्म का में पोरबंदर था हुआ।,0.366,True,True,1.0
+7,hi,orthographic,5,5,5,drop|drop|drop|swap|drop,महातमा गाधी का जनम पोरबंदर मे हूआ था।,0.122,True,True,1.0
+7,hi,word_order,5,5,3,swap,महात्मा का गांधी जन्म में पोरबंदर था हुआ।,0.39,True,True,1.0
+7,hi,factual_error,1,1,1,fact_sub,महात्मा गांधी का जन्म अहमदाबाद में हुआ था।,0.171,False,True,1.0
+7,te,clean,0,0,0,,మహాత్మా గాంధీ పోరుబందర్‌లో జన్మించారు.,0.0,True,False,1.0
+7,te,orthographic,1,1,1,swap,మహాత్మా గాంధీ పోరుబందర్‌లో జన్మించారూ.,0.026,True,True,1.0
+7,te,word_order,1,1,1,swap,గాంధీ మహాత్మా పోరుబందర్‌లో జన్మించారు.,0.316,True,True,1.0
+7,te,orthographic,3,3,3,swap|drop|drop,మహాతమా గాధీ పోరుబందర్‌లో జన్మించారూ.,0.079,True,True,1.0
+7,te,word_order,3,3,1,swap,మహాత్మా పోరుబందర్‌లో గాంధీ జన్మించారు.,0.316,True,True,1.0
+7,te,orthographic,5,5,5,drop|drop|swap|drop|drop,మహాతమా గాధి పోరుబందర్‌లో జనమిచారు.,0.132,True,True,1.0
+7,te,word_order,5,5,2,swap,గాంధీ మహాత్మా జన్మించారు పోరుబందర్‌లో.,0.684,True,True,1.0
+7,te,factual_error,1,1,1,fact_sub,మహాత్మా గాంధీ అహ్మదాబాద్‌లో జన్మించారు.,0.211,False,True,1.0
+7,ta,clean,0,0,0,,மகாத்மா காந்தி போர்பந்தரில் பிறந்தார்.,0.0,True,False,1.0
+7,ta,orthographic,1,1,1,swap,மகாத்மா காந்தீ போர்பந்தரில் பிறந்தார்.,0.026,True,True,1.0
+7,ta,word_order,1,1,1,swap,காந்தி மகாத்மா போர்பந்தரில் பிறந்தார்.,0.211,True,True,1.0
+7,ta,orthographic,3,3,3,drop|drop|drop,மகாதமா காநதி போர்பந்தரில் பிறநதார்.,0.079,True,True,1.0
+7,ta,word_order,3,3,2,swap,காந்தி மகாத்மா பிறந்தார் போர்பந்தரில்.,0.579,True,True,1.0
+7,ta,orthographic,5,5,5,drop|drop|swap|swap|drop,மகாதமா காந்தீ போர்பந்தரில் பீறநதார.,0.132,True,True,1.0
+7,ta,word_order,5,5,2,swap,காந்தி மகாத்மா பிறந்தார் போர்பந்தரில்.,0.579,True,True,1.0
+7,ta,factual_error,1,1,1,fact_sub,மகாத்மா காந்தி அகமதாபாத்தில் பிறந்தார்.,0.211,False,True,1.0
+8,en,clean,0,0,0,,The Ganga river originates from the Gangotri glacier.,0.0,True,False,1.0
+8,en,orthographic,1,1,1,transpose,The Ganga river originates from the Gangotri glaicer.,0.038,True,True,1.0
+8,en,word_order,1,1,1,swap,The river Ganga originates from the Gangotri glacier.,0.189,True,True,1.0
+8,en,orthographic,3,3,3,transpose|transpose|transpose,The Gnaga river originates form the Gangotri galcier.,0.113,True,True,1.0
+8,en,word_order,3,3,3,swap,Ganga The originates river from the glacier Gangotri.,0.528,True,True,1.0
+8,en,orthographic,5,5,5,transpose|transpose|transpose|transpose|transpose,The Gagna rvier originaets form the Gangotri glaicer.,0.189,True,True,1.0
+8,en,word_order,5,5,3,swap,Ganga The originates river from Gangotri the glacier.,0.396,True,True,1.0
+8,en,factual_error,1,1,1,fact_sub,The Ganga river originates from the Yamunotri glacier.,0.075,False,True,1.0
+8,hi,clean,0,0,0,,गंगा नदी गंगोत्री हिमनद से निकलती है।,0.0,True,False,1.0
+8,hi,orthographic,1,1,1,swap,गंगा नदी गंगोत्री हीमनद से निकलती है।,0.027,True,True,1.0
+8,hi,word_order,1,1,1,swap,गंगा नदी गंगोत्री हिमनद से है निकलती।,0.162,True,True,1.0
+8,hi,orthographic,3,3,3,swap|swap|drop,गगा नदी गंगोत्री हीमनद से नीकलती है।,0.081,True,True,1.0
+8,hi,word_order,3,3,3,swap,गंगा गंगोत्री नदी से हिमनद है निकलती।,0.432,True,True,1.0
+8,hi,orthographic,5,5,5,swap|swap|swap|swap|swap,गंगा नदि गंगोत्री हीमनद सै निकलति हे।,0.135,True,True,1.0
+8,hi,word_order,5,5,3,swap,नदी गंगा हिमनद गंगोत्री से है निकलती।,0.486,True,True,1.0
+8,hi,factual_error,1,1,1,fact_sub,गंगा नदी यमुनोत्री हिमनद से निकलती है।,0.108,False,True,1.0
+8,te,clean,0,0,0,,గంగా నది గంగోత్రి హిమానీనదం నుండి ఉద్భవిస్తుంది.,0.0,True,False,1.0
+8,te,orthographic,1,1,1,drop,గంగా నది గంగోత్రి హిమానీనదం నుండి ఉద్భవిస్తుది.,0.021,True,True,1.0
+8,te,word_order,1,1,1,swap,గంగా నది గంగోత్రి హిమానీనదం ఉద్భవిస్తుంది నుండి.,0.25,True,True,1.0
+8,te,orthographic,3,3,3,swap|swap|swap,గంగా నది గంగోత్రి హిమానినదం నూండి ఉద్భవీస్తుంది.,0.062,True,True,1.0
+8,te,word_order,3,3,2,swap,గంగా గంగోత్రి నది హిమానీనదం ఉద్భవిస్తుంది నుండి.,0.417,True,True,1.0
+8,te,orthographic,5,5,5,swap|drop|swap|swap|drop,గగా నదీ గంగోత్రి హిమానినదం నుండీ ఉద్భవిస్తుది.,0.104,True,True,1.0
+8,te,word_order,5,5,3,swap,నది గంగా హిమానీనదం గంగోత్రి ఉద్భవిస్తుంది నుండి.,0.479,True,True,1.0
+8,te,factual_error,1,1,1,fact_sub,గంగా నది యమునోత్రి హిమానీనదం నుండి ఉద్భవిస్తుంది.,0.083,False,True,1.0
+8,ta,clean,0,0,0,,கங்கை நதி கங்கோத்ரி பனிப்பாறையில் இருந்து உருவாகிறது.,0.0,True,False,1.0
+8,ta,orthographic,1,1,1,drop,கங்கை நதி கங்கோத்ரி பனிபபாறையில் இருந்து உருவாகிறது.,0.019,True,True,1.0
+8,ta,word_order,1,1,1,swap,நதி கங்கை கங்கோத்ரி பனிப்பாறையில் இருந்து உருவாகிறது.,0.151,True,True,1.0
+8,ta,orthographic,3,3,3,swap|swap|swap,கங்கை நதீ கங்கோத்ரி பனீப்பாறையில் இருந்தூ உருவாகிறது.,0.057,True,True,1.0
+8,ta,word_order,3,3,2,swap,நதி கங்கை கங்கோத்ரி இருந்து பனிப்பாறையில் உருவாகிறது.,0.453,True,True,1.0
+8,ta,orthographic,5,5,5,swap|swap|swap|drop|drop,கஙகை நதீ கங்கோத்ரி பனீப்பாறையில் இருநது உரூவாகிறது.,0.094,True,True,1.0
+8,ta,word_order,5,5,2,swap,கங்கை கங்கோத்ரி நதி இருந்து பனிப்பாறையில் உருவாகிறது.,0.453,True,True,1.0
+8,ta,factual_error,1,1,1,fact_sub,கங்கை நதி யமுனோத்ரி பனிப்பாறையில் இருந்து உருவாகிறது.,0.075,False,True,1.0
+9,en,clean,0,0,0,,The human heart has 4 chambers.,0.0,True,False,1.0
+9,en,orthographic,1,1,1,transpose,The human herat has 4 chambers.,0.065,True,True,1.0
+9,en,word_order,1,1,1,swap,The heart human has 4 chambers.,0.258,True,True,1.0
+9,en,orthographic,3,3,3,transpose|transpose|transpose,The hmuan herat has 4 chamebrs.,0.194,True,True,1.0
+9,en,word_order,3,3,2,swap,human The heart 4 has chambers.,0.387,True,True,1.0
+9,en,orthographic,5,5,4,transpose|transpose|transpose|transpose,The huamn herat has 4 chmaebrs.,0.226,True,True,1.0
+9,en,word_order,5,5,3,swap,human The has heart chambers 4.,0.484,True,True,1.0
+9,en,factual_error,1,1,1,fact_sub,The human heart has 3 chambers.,0.032,False,True,1.0
+9,hi,clean,0,0,0,,मानव हृदय में 4 कक्ष होते हैं।,0.0,True,False,1.0
+9,hi,orthographic,1,1,1,swap,मानव हृदय में 4 कक्ष होते हें।,0.033,True,True,1.0
+9,hi,word_order,1,1,1,swap,मानव हृदय में कक्ष 4 होते हैं।,0.133,True,True,1.0
+9,hi,orthographic,3,3,3,swap|swap|drop,मानव हृदय मैं 4 ककष होतै हैं।,0.1,True,True,1.0
+9,hi,word_order,3,3,3,swap,हृदय मानव 4 में होते कक्ष हैं।,0.567,True,True,1.0
+9,hi,orthographic,5,5,5,drop|drop|swap|swap|swap,मानव हृदय मैं 4 ककष हौतै है।,0.167,True,True,1.0
+9,hi,word_order,5,5,2,swap,मानव में हृदय 4 होते कक्ष हैं।,0.5,True,True,1.0
+9,hi,factual_error,1,1,1,fact_sub,मानव हृदय में 3 कक्ष होते हैं।,0.033,False,True,1.0
+9,te,clean,0,0,0,,మానవ హృదయంలో 4 గదులు ఉంటాయి.,0.0,True,False,1.0
+9,te,orthographic,1,1,1,swap,మానవ హృదయంలొ 4 గదులు ఉంటాయి.,0.036,True,True,1.0
+9,te,word_order,1,1,1,swap,మానవ హృదయంలో 4 ఉంటాయి గదులు.,0.429,True,True,1.0
+9,te,orthographic,3,3,3,drop|drop|swap,మానవ హృదయలో 4 గదూలు ఉటాయి.,0.107,True,True,1.0
+9,te,word_order,3,3,2,swap,హృదయంలో మానవ గదులు 4 ఉంటాయి.,0.393,True,True,1.0
+9,te,orthographic,5,5,5,swap|drop|swap|swap|drop,మానవ హృదయలొ 4 గదూలు ఉటాయీ.,0.179,True,True,1.0
+9,te,word_order,5,5,2,swap,మానవ 4 హృదయంలో ఉంటాయి గదులు.,0.536,True,True,1.0
+9,te,factual_error,1,1,1,fact_sub,మానవ హృదయంలో 3 గదులు ఉంటాయి.,0.036,False,True,1.0
+9,ta,clean,0,0,0,,மனித இதயத்தில் 4 அறைகள் உள்ளன.,0.0,True,False,1.0
+9,ta,orthographic,1,1,1,drop,மனித இதயத்தில் 4 அறைகள் உளளன.,0.033,True,True,1.0
+9,ta,word_order,1,1,1,swap,மனித இதயத்தில் 4 உள்ளன அறைகள்.,0.333,True,True,1.0
+9,ta,orthographic,3,3,3,drop|drop|drop,மனித இதயத்தில 4 அறைகள உளளன.,0.1,True,True,1.0
+9,ta,word_order,3,3,2,swap,இதயத்தில் மனித 4 உள்ளன அறைகள்.,0.667,True,True,1.0
+9,ta,orthographic,5,5,5,drop|drop|drop|swap|drop,மனீத இதயததில 4 அறைகள உளளன.,0.167,True,True,1.0
+9,ta,word_order,5,5,2,swap,மனித 4 இதயத்தில் உள்ளன அறைகள்.,0.433,True,True,1.0
+9,ta,factual_error,1,1,1,fact_sub,மனித இதயத்தில் 3 அறைகள் உள்ளன.,0.033,False,True,1.0
+10,en,clean,0,0,0,,Mount Everest is the highest mountain in the world.,0.0,True,False,1.0
+10,en,orthographic,1,1,1,transpose,Mount Everest is the higehst mountain in the world.,0.039,True,True,1.0
+10,en,word_order,1,1,1,swap,Mount Everest is the highest in mountain the world.,0.118,True,True,1.0
+10,en,orthographic,3,3,3,transpose|transpose|transpose,Monut Everest is the hihgest monutain in the world.,0.118,True,True,1.0
+10,en,word_order,3,3,3,swap,Everest Mount the is highest mountain the in world.,0.392,True,True,1.0
+10,en,orthographic,5,5,5,transpose|transpose|transpose|transpose|transpose,Monut Everest is the hgiehst moutnain in the wolrd.,0.176,True,True,1.0
+10,en,word_order,5,5,4,swap,Everest Mount is highest the in mountain world the.,0.588,True,True,1.0
+10,en,factual_error,1,1,1,fact_sub,Mount Kangchenjunga is the highest mountain in the world.,0.235,False,True,1.0
+10,hi,clean,0,0,0,,माउंट एवरेस्ट दुनिया का सबसे ऊँचा पर्वत है।,0.0,True,False,1.0
+10,hi,orthographic,1,1,1,drop,माउट एवरेस्ट दुनिया का सबसे ऊँचा पर्वत है।,0.023,True,True,1.0
+10,hi,word_order,1,1,1,swap,माउंट दुनिया एवरेस्ट का सबसे ऊँचा पर्वत है।,0.326,True,True,1.0
+10,hi,orthographic,3,3,3,drop|swap|swap,माउट एवरेस्ट दुनीया का सबसै ऊँचा पर्वत है।,0.07,True,True,1.0
+10,hi,word_order,3,3,3,swap,एवरेस्ट माउंट दुनिया का ऊँचा सबसे है पर्वत।,0.558,True,True,1.0
+10,hi,orthographic,5,5,5,drop|swap|swap|drop|swap,माउट एवरेस्ट दूनिया का सबसै ऊँचा परवत हे।,0.116,True,True,1.0
+10,hi,word_order,5,5,3,swap,एवरेस्ट माउंट दुनिया सबसे का ऊँचा है पर्वत।,0.558,True,True,1.0
+10,hi,factual_error,1,1,1,fact_sub,माउंट कंचनजंगा दुनिया का सबसे ऊँचा पर्वत है।,0.186,False,True,1.0
+10,te,clean,0,0,0,,ఎవరెస్ట్ శిఖరం ప్రపంచంలోనే ఎత్తైన పర్వతం.,0.0,True,False,1.0
+10,te,orthographic,1,1,1,drop,ఎవరెస్ట్ శిఖరం ప్రపంచంలోనే ఎతతైన పర్వతం.,0.024,True,True,1.0
+10,te,word_order,1,1,1,swap,ఎవరెస్ట్ ప్రపంచంలోనే శిఖరం ఎత్తైన పర్వతం.,0.293,True,True,1.0
+10,te,orthographic,3,3,3,drop|drop|drop,ఎవరెస్ట్ శిఖర ప్రపంచలోనే ఎత్తైన పరవతం.,0.073,True,True,1.0
+10,te,word_order,3,3,2,swap,ఎవరెస్ట్ ప్రపంచంలోనే శిఖరం పర్వతం ఎత్తైన.,0.463,True,True,1.0
+10,te,orthographic,5,5,5,drop|drop|swap|drop|drop,ఎవరెస్ట్ శిఖర ప్రపంచలొనే ఎతతైన పరవతం.,0.122,True,True,1.0
+10,te,word_order,5,5,2,swap,శిఖరం ఎవరెస్ట్ ఎత్తైన ప్రపంచంలోనే పర్వతం.,0.463,True,True,1.0
+10,te,factual_error,1,1,1,fact_sub,కాంచనజంగా శిఖరం ప్రపంచంలోనే ఎత్తైన పర్వతం.,0.22,False,True,1.0
+10,ta,clean,0,0,0,,எவரெஸ்ட் சிகரம் உலகின் மிக உயரமான மலை ஆகும்.,0.0,True,False,1.0
+10,ta,orthographic,1,1,1,drop,எவரெஸ்ட் சிகரம் உலகின் மிக உயரமான மலை ஆகும.,0.023,True,True,1.0
+10,ta,word_order,1,1,1,swap,எவரெஸ்ட் சிகரம் உலகின் உயரமான மிக மலை ஆகும்.,0.182,True,True,1.0
+10,ta,orthographic,3,3,3,swap|swap|swap,எவரெஸ்ட் சீகரம் உலகீன் மிக உயரமான மலை ஆகூம்.,0.068,True,True,1.0
+10,ta,word_order,3,3,3,swap,எவரெஸ்ட் உலகின் சிகரம் உயரமான மிக ஆகும் மலை.,0.386,True,True,1.0
+10,ta,orthographic,5,5,5,swap|drop|swap|swap|swap,எவரெஸ்ட் சீகரம உலகீன் மீக உயரமான மலை ஆகூம்.,0.114,True,True,1.0
+10,ta,word_order,5,5,2,swap,எவரெஸ்ட் உலகின் சிகரம் மிக மலை உயரமான ஆகும்.,0.364,True,True,1.0
+10,ta,factual_error,1,1,1,fact_sub,கஞ்சன்ஜங்கா சிகரம் உலகின் மிக உயரமான மலை ஆகும்.,0.205,False,True,1.0
