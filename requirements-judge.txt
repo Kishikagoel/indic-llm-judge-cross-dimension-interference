@@ -1,0 +1,6 @@
+vllm
+huggingface_hub
+numpy
+scipy
+matplotlib
+openpyxl
